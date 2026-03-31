@@ -160,10 +160,10 @@ streamlit run dashboard.py
 ![Pipeline](screenshots/pipeline.png)
 
 ### Database Output
-![Database](screenshots/database.png)
+![Database](screenshots/dashboard.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/database.png)
 
 ### Postman Testing
 ![Postman](screenshots/postman.png)
