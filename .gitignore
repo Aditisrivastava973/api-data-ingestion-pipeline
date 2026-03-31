@@ -1,0 +1,27 @@
+# 🔹 Python cache
+__pycache__/
+*.pyc
+
+# 🔹 Virtual environment
+.venv/
+
+# 🔹 Logs
+logs/
+*.log
+
+# 🔹 Data (ignore files but keep folder)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 IDE files
+.vscode/
+.idea/
+
+# 🔹 Env files
+.env
